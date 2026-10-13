@@ -1,3 +1,5 @@
+1. * `_****![alt](url)****_`
+***
 Welcome to the Per-Aspera-game-website wiki!
 Key Interface Sections & Layout
 ​Top Navigation & Header Area:
